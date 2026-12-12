@@ -2,6 +2,13 @@
 
 | Phase | Người kiểm → chủ khúc | Frame | Vật | Vấn đề | Đã sửa |
 |---|---|---|---|---|---|
+| Phase 1 | 3 (Việt Anh) → 4 (Duy Anh) | 15–21 | Pedestrian tại `(50.2, -6.2)` | Cách xe ~50 m, vượt ngưỡng 40 m theo guideline, cần xóa | Chưa |
+| Phase 1 | 3 (Việt Anh) → 4 (Duy Anh) | 15–24 | Truck tại `(40.8, 0.2)` | Cách xe 40,8 m (frame 15) đến 49,6 m (frame 24), vượt ngưỡng 40 m, cần xóa | Chưa |
+| Phase 1 | 3 (Việt Anh) → 4 (Duy Anh) | 20–24 | Pedestrian tại `(48.4, -5.1)` và `(47.6, -4.9)` | Cách xe ~48 m, vượt ngưỡng 40 m, cần xóa | Chưa |
+| Phase 1 | 3 (Việt Anh) → 4 (Duy Anh) | 15–24 | Nhóm 5 Pedestrian vỉa hè phải, x ≈ 16–19, y ≈ −4,6 đến −7,8 | Thiếu khối: nhóm này được STT 1, 2, 3 gán ở frame 0–15, mỗi người còn 150–900 điểm LiDAR ở frame 15–24; cần đối chiếu ảnh và bổ sung | Chưa |
+| Phase 1 | 3 (Việt Anh) → 4 (Duy Anh) | 16–24 | Pedestrian tại `(23.4, -8.7)` | Chỉ gán ở frame 15, các frame 16–24 vẫn còn 69–280 điểm LiDAR (vật đi dần tới `(25.3, -8.0)`); cần bổ sung | Chưa |
+| Phase 1 | 3 (Việt Anh) → 4 (Duy Anh) | 19–20 | 2 Pedestrian vỉa hè trái tại `(24.4, 8.3)` / `(24.5, 8.8)` | Khối dừng ở frame 17/18 nhưng frame 19–20 vẫn còn 50–72 điểm quanh `(25.1–25.4, 9.1)`; kiểm tra lại ảnh, nếu còn thấy thì gán tiếp | Chưa |
+| Phase 1 | 3 (Việt Anh) → 4 (Duy Anh) | 17, 18, 22 | Pedestrian `(24.4, 8.3)` (f17), Pedestrian `(24.5, 8.8)` (f18), Van `(27.4, 3.8)` (f22) | Đáy khối ăn xuống mặt đường 0,30 / 0,32 / 0,47 m; nâng khối cho đáy chạm đất | Chưa |
 | Phase 1 | 4 (Duy Anh) → 1 (An) | 0–4 | Car tại `(-38.2, 30.3)` | Khoảng cách ~48,8 m (vượt ngưỡng 40 m theo guideline) và ở phía sau (`x < 0`), cần kiểm tra lại ảnh camera và xóa nếu ngoài vùng gán | Chưa |
 | Phase 1 | 4 (Duy Anh) → 1 (An) | 0–1 | Car tại `(41.2, 3.4)` / `(40.2, 3.5)` | Khoảng cách 41,3 m (frame 0) và 40,3 m (frame 1), vượt ngưỡng 40 m (từ frame 2 mới vào 39,4 m) | Chưa |
 | Phase 1 | 4 (Duy Anh) → 1 (An) | 3 | Car tại `(35.9, 4.5)` | Cao độ `z = +1,81 m` bị lơ lửng cao bất thường so với mặt đường (frame 2 và 4 ở `z = -0,67` / `-0,57 m`) | Chưa |
