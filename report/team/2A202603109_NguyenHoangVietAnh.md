@@ -4,7 +4,7 @@
 
 - Họ tên: Nguyễn Hoàng Việt Anh
 - MSSV: 2A202603109
-- Email: ...
+- Email: nghoangvietanh382004@gmail.com
 - STT trong nhóm (khớp `<số>.json`): 3
 - Khúc phụ trách (frame): 9–15
 - Vai trò trong nhóm: Giữ sổ ID
