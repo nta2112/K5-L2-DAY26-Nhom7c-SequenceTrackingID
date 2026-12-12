@@ -2,9 +2,9 @@
 
 ## Thông tin nhóm
 
-- Tên nhóm:
-- Lớp / Level:
-- Repo nhóm: `K5-<Level>-DAY26-<TenNhom>-SequenceTrackingID`
+- Tên nhóm: Nhom7c
+- Lớp / Level: L2
+- Repo nhóm: `K5-L2-DAY26-Nhom7c-SequenceTrackingID`
 
 ## Thành viên
 
@@ -12,25 +12,37 @@ Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nh�
 
 | STT | Họ tên | MSSV | Email | Khúc (frame) | Vai trò |
 | --: | ------ | ---- | ----- | ------------ | ------- |
-|   1 | ...    | ...  | ...   | 0–4          | Trưởng nhóm |
-|   2 | ...    | ...  | ...   | 4–9          | Giữ guideline |
-|   3 | ...    | ...  | ...   | 9–15         | Giữ sổ ID |
-|   4 | ...    | ...  | ...   | 15–24        | QC (kiêm viết báo cáo & kiểm hướng/kích thước nếu nhóm 4) |
+|   1 | Nguyen Truong An | ...  | ...   | 0–4          | Trưởng nhóm |
+|   2 | Phong            | ...  | ...   | 4–9          | Giữ guideline |
+|   3 | Việt Anh         | ...  | ...   | 9–15         | Giữ sổ ID |
+|   4 | Duy Anh          | ...  | ...   | 15–24        | QC (kiêm viết báo cáo & kiểm hướng/kích thước nếu nhóm 4) |
 
 *(Nếu nhóm 5 hoặc 6 người, thêm dòng 5, 6 và cập nhật cột `Khúc (frame)` đúng theo bảng chia khúc trong `PHOI_HOP.md`.)*
 
 ## Cá nhân
 
-Mỗi thành viên đồng thời tạo một báo cáo riêng trong `report/team/` theo dạng:
+Mỗi thành viên đồng thời tạo một báo cáo riêng trong `report/team/` theo dạng đặt tên `MSSV_HoTen.md` (MSSV và họ tên không dấu, không khoảng trắng), ví dụ `20241234_NguyenVanAn.md`.
 
-```text
-report/team/<MSSV>_<HoTen>.md
-```
+### Nguyen Truong An - MSSV: ...
 
-Ví dụ: `report/team/20241234_NguyenVanAn.md`.
+- **STT & khúc phụ trách:** 1 — frame 0–4
+- **Vai trò & phần việc cụ thể:** Trưởng nhóm: fork repo, quản lý repo nhóm, chạy ghép Phase 1/2, tự kiểm và push
+- **Bằng chứng:** `nop_bai/p1/goc/1.json`, `nop_bai/p2/goc/1.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`
 
-### <HoVaTen>-<MSSV>
+### Phong - MSSV: ...
 
-- **STT & khúc phụ trách:** ...
-- **Vai trò & phần việc cụ thể:** ...
-- **Bằng chứng:** `nop_bai/p1/goc/<số>.json`, `nop_bai/p2/goc/<số>.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
+- **STT & khúc phụ trách:** 2 — frame 4–9
+- **Vai trò & phần việc cụ thể:** Giữ guideline, cập nhật `QUYET_DINH.md`
+- **Bằng chứng:** `nop_bai/p1/goc/2.json`, `nop_bai/p2/goc/2.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`
+
+### Việt Anh - MSSV: ...
+
+- **STT & khúc phụ trách:** 3 — frame 9–15
+- **Vai trò & phần việc cụ thể:** Giữ sổ ID, cập nhật `SO_ID.csv`
+- **Bằng chứng:** `nop_bai/p1/goc/3.json`, `nop_bai/p2/goc/3.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`
+
+### Duy Anh - MSSV: ...
+
+- **STT & khúc phụ trách:** 4 — frame 15–24
+- **Vai trò & phần việc cụ thể:** QC kiêm viết báo cáo nhóm và kiểm hướng/kích thước, cập nhật `KIEM_CHEO.md`
+- **Bằng chứng:** `nop_bai/p1/goc/4.json`, `nop_bai/p2/goc/4.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`
