@@ -1,4 +1,4 @@
-# Báo cáo cá nhân — HoVaTen-MSSV
+# Báo cáo cá nhân - HoVaTen-MSSV
 
 Sao chép mẫu này thành tệp riêng cho từng thành viên trong `report/team/` theo quy tắc `MSSV_HoTen.md` (không dấu, không khoảng trắng).
 
