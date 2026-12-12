@@ -14,7 +14,7 @@ Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nh�
 | --: | ------ | ---- | ----- | ------------ | ------- |
 |   1 | Nguyen Truong An | ...  | ...   | 0–4          | Trưởng nhóm |
 |   2 | Đinh Trường Phong | 2A202603126 | dinhtruongphong2752004@gmail.com | 4–9          | Giữ guideline |
-|   3 | Việt Anh         | ...  | ...   | 9–15         | Giữ sổ ID |
+|   3 | Nguyễn Hoàng Việt Anh | 2A202603109 | ...   | 9–15         | Giữ sổ ID |
 |   4 | Trương Duy Anh   | 2A202603027 | duyanh211105@gmail.com | 15–24        | QC (kiêm viết báo cáo & kiểm hướng/kích thước nếu nhóm 4) |
 
 *(Nếu nhóm 5 hoặc 6 người, thêm dòng 5, 6 và cập nhật cột `Khúc (frame)` đúng theo bảng chia khúc trong `PHOI_HOP.md`.)*
@@ -35,7 +35,7 @@ Mỗi thành viên đồng thời tạo một báo cáo riêng trong `report/tea
 - **Vai trò & phần việc cụ thể:** Giữ guideline, cập nhật `QUYET_DINH.md`
 - **Bằng chứng:** `nop_bai/p1/goc/2.json`, `nop_bai/p2/goc/2.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`
 
-### Việt Anh - MSSV: ...
+### Nguyễn Hoàng Việt Anh - MSSV: 2A202603109
 
 - **STT & khúc phụ trách:** 3 — frame 9–15
 - **Vai trò & phần việc cụ thể:** Giữ sổ ID, cập nhật `SO_ID.csv`
