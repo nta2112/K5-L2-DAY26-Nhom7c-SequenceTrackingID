@@ -1,20 +1,33 @@
 gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
-1,Car,"vị trí đầu (22.7, 5.9)",9,19,4
-2,Car,"vị trí đầu (31.0, 6.0)",9,24,4
-3,Car,"vị trí đầu (39.3, 6.5)",18,24,4
-4,Van,"vị trí đầu (33.2, 3.5)",9,22,4
-5,Truck,"vị trí đầu (30.1, 0.3)",9,24,4
-6,Pedestrian,"vị trí đầu (33.0, -3.8)",9,24,4
-7,Pedestrian,"vị trí đầu (33.1, -5.3)",9,24,4
-8,Pedestrian,"vị trí đầu (33.2, -4.7)",9,24,4
-9,Pedestrian,"vị trí đầu (23.1, 8.0)",9,17,4
-10,Pedestrian,"vị trí đầu (23.1, 8.5)",9,18,4
-11,Pedestrian,"vị trí đầu (22.3, -9.1)",10,15,4
-12,Pedestrian,"vị trí đầu (50.2, -6.2)",15,23,4
-13,Pedestrian,"vị trí đầu (48.4, -5.1)",20,24,4
-14,Pedestrian,"vị trí đầu (14.3, -8.3)",9,15,3
-15,Pedestrian,"vị trí đầu (14.9, -7.4)",9,15,3
-16,Pedestrian,"vị trí đầu (14.8, -6.7)",9,15,3
-17,Pedestrian,"vị trí đầu (14.7, -6.0)",9,15,3
-18,Pedestrian,"vị trí đầu (15.1, -5.2)",9,15,3
-19,Cyclist,"vị trí đầu (20.4, 4.1)",9,12,3
+1,Pedestrian,"Pedestrian (dong bo STT1, STT2)",0,9,"STT1, STT2"
+2,Pedestrian,"Pedestrian (dong bo STT1, STT2)",0,9,"STT1, STT2"
+3,Pedestrian,"Pedestrian (dong bo STT1, STT2, STT3)",0,15,"STT1, STT2, STT3"
+4,Pedestrian,Pedestrian (dong bo STT1),0,0,STT1
+5,Pedestrian,"Pedestrian (dong bo STT1, STT2, STT3)",0,15,"STT1, STT2, STT3"
+6,Pedestrian,"Pedestrian (dong bo STT1, STT2, STT3)",0,15,"STT1, STT2, STT3"
+7,Pedestrian,"Pedestrian (dong bo STT1, STT2, STT3)",0,15,"STT1, STT2, STT3"
+8,Pedestrian,Pedestrian (dong bo STT1),0,3,STT1
+9,Car,"Car (dong bo STT1, STT2)",0,9,"STT1, STT2"
+10,Car,"Car (dong bo STT1, STT2, STT3, STT4)",0,19,"STT1, STT2, STT3, STT4"
+11,Car,"Car (dong bo STT1, STT2)",0,9,"STT1, STT2"
+12,Pedestrian,Pedestrian (dong bo STT1),0,4,STT1
+13,Pedestrian,"Pedestrian (dong bo STT1, STT2)",0,9,"STT1, STT2"
+14,Pedestrian,"Pedestrian (dong bo STT1, STT2)",0,9,"STT1, STT2"
+15,Pedestrian,"Pedestrian (dong bo STT1, STT2)",0,9,"STT1, STT2"
+16,Cyclist,"Cyclist (dong bo STT1, STT2)",0,9,"STT1, STT2"
+17,Car,Car (dong bo STT1),0,4,STT1
+18,Pedestrian,"Pedestrian (dong bo STT1, STT2, STT3)",1,15,"STT1, STT2, STT3"
+19,Cyclist,"Cyclist (dong bo STT2, STT3)",5,12,"STT2, STT3"
+20,Van,"Van (dong bo STT3, STT4)",9,22,"STT3, STT4"
+21,Pedestrian,"Pedestrian (dong bo STT3, STT4)",9,24,"STT3, STT4"
+22,Pedestrian,"Pedestrian (dong bo STT3, STT4)",9,24,"STT3, STT4"
+23,Pedestrian,"Pedestrian (dong bo STT3, STT4)",9,24,"STT3, STT4"
+24,Car,"Car (dong bo STT3, STT4)",9,24,"STT3, STT4"
+25,Truck,Truck (dong bo STT3),9,14,STT3
+26,Pedestrian,"Pedestrian (dong bo STT3, STT4)",9,17,"STT3, STT4"
+27,Pedestrian,"Pedestrian (dong bo STT3, STT4)",9,18,"STT3, STT4"
+28,Pedestrian,Pedestrian (dong bo STT3),10,15,STT3
+29,Truck,Truck (dong bo STT4),15,24,STT4
+30,Pedestrian,Pedestrian (dong bo STT4),15,23,STT4
+31,Car,Car (dong bo STT4),18,24,STT4
+32,Pedestrian,Pedestrian (dong bo STT4),20,24,STT4

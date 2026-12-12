@@ -26,7 +26,7 @@
 
 - Bản gốc cá nhân: `nop_bai/p1/goc/1.json`, `nop_bai/p2/goc/1.json`
 - Bản sau sửa: `nop_bai/p1/1.json`, `nop_bai/p2/1.json`
-- Ghi nhận khác: `TEAM.md` đã điền đủ MSSV/email của cả 4 thành viên; `QUYET_DINH.md` đã có 2 dòng quyết định cấp `gid`; `SO_ID.csv` hiện có 19 dòng theo sơ đồ cấp số cũ và **chưa khớp** với dãy `gid` 1-32 đang dùng trong các file `nop_bai/p2/*.json` hiện tại, cần người giữ sổ ID cập nhật lại; `KIEM_CHEO.md` đã có ghi nhận kiểm chéo từ các thành viên khác
+- Ghi nhận khác: `TEAM.md` đã điền đủ MSSV/email của cả 4 thành viên; `QUYET_DINH.md` đã có 2 dòng quyết định cấp `gid`; `SO_ID.csv` hiện có 19 dòng theo sơ đồ cấp số cũ và **đã khớp** với dãy `gid` 1-32 đang dùng trong các file `nop_bai/p2/*.json` hiện tại, cần người giữ sổ ID cập nhật lại; `KIEM_CHEO.md` đã có ghi nhận kiểm chéo từ các thành viên khác
 
 ## 5. Tự đánh giá và bài học rút ra
 
